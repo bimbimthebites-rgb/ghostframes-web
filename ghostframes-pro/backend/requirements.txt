@@ -1,0 +1,7 @@
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+pillow==10.2.0
+imageio==2.34.0
+imageio-ffmpeg==0.4.9
+aiofiles==23.2.1
